@@ -12,10 +12,6 @@ This project focuses on analysing Blinkit sales data using Microsoft Power BI. T
 
 The dashboard presents key business metrics and visual insights to help understand sales patterns and outlet performance.
 
-## Dashboard Preview
-
-![Blinkit Power BI Dashboard](dashboard-screenshot.png)
-
 ## Key Performance Indicators (KPIs)
 
 - **Total Sales:** $1.20M
