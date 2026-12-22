@@ -1,8 +1,8 @@
-# Blinkit-Sales-Analysis-PowerBI
-Interactive Power BI dashboard analysing Blinkit sales performance, product categories and outlet trends.
 <p align="center">
   <img src="blinkit-banner.png" width="100%" alt="Blinkit Sales Analysis Dashboard">
 </p>
+# Blinkit-Sales-Analysis-PowerBI
+Interactive Power BI dashboard analysing Blinkit sales performance, product categories and outlet trends.
 
 # Blinkit Sales Analysis – Power BI Dashboard
 
